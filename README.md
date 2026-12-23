@@ -3,7 +3,7 @@
 The download page for our paintball game (early test version, Windows).
 
 1. Download **[PaintballLauncher.exe](../../releases/latest/download/PaintballLauncher.exe)** and open it.
-2. It fetches the game (about 610 MB the first time) and keeps it up to date.
+2. It fetches the game (about 650 MB the first time) and keeps it up to date.
 3. Press **PLAY**.
 
 - "Windows protected your PC"? The launcher is not signed, so Windows does not know it yet. Press **More info**, then **Run anyway**.
