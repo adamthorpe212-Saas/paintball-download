@@ -11,3 +11,5 @@ The download page for our paintball game (early test version, Windows).
 - If Windows asks about the network, allow it.
 
 You need about 2.5 GB of free space. Made with [Godot](https://godotengine.org/license) and [GodotSteam](https://codeberg.org/godotsteam/godotsteam) (both MIT licence). Menu song by LILPEARX.
+
+[Privacy policy](PRIVACY.md) · [Licences](LICENCES.txt)
